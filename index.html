@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz App in JavaScript</title>
+    <!-- Linking Google Fonts for Icons -->
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@24,400,0,0" />
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Quiz configuration container -->
+    <div class="config-container active">
+        <h2 class="config-title">Quiz Configuration</h2>
+
+        <div class="config-option">
+            <h4 class="option-title">Select Category</h4>
+            <div class="category-options">
+                <button class="option-btn active" data-category="programming">Programming</button>
+                <button class="option-btn" data-category="geography">Geography</button>
+                <button class="option-btn" data-category="mathematics">Mathematics</button>
+                <button class="option-btn" data-category="entertainment">Entertainment</button>
+            </div>
+        </div>
+
+        <div class="config-option">
+            <h4 class="option-title">No. of Questions</h4>
+            <div class="question-options">
+                <button class="option-btn" data-count="5">5</button>
+                <button class="option-btn active" data-count="10">10</button>
+                <button class="option-btn" data-count="15">15</button>
+                <button class="option-btn" data-count="20">20</button>
+                <button class="option-btn" data-count="25">25</button>
+                <button class="option-btn" data-count="30">30</button>
+            </div>
+        </div>
+
+        <button class="start-quiz-btn">Start Quiz</button>
+    </div>
+
+    <!-- Quiz container -->
+    <div class="quiz-container">
+        <header class="quiz-header">
+            <h2 class="quiz-title">Quiz Application</h2>
+            <div class="quiz-timer">
+                <span class="material-symbols-rounded">timer</span>
+                <p class="time-duration">15s</p>
+            </div>
+        </header>
+
+        <div class="quiz-content">
+            <p class="question-text"></p>
+            <ul class="options-list"></ul>
+        </div>
+
+        <footer class="quiz-footer">
+            <span class="question-total"></span>
+            <button class="next-question-btn" disabled>Next</button>
+        </footer>
+    </div>
+
+    <!-- Quiz over / result container -->
+    <div class="result-container">
+        <div class="result-icon">🎉</div>
+        <h2 class="result-title">Quiz Completed!</h2>
+        <p class="result-score">
+            You scored <span class="final-score">0</span> out of <span class="total-score">0</span>
+        </p>
+        <button class="play-again-btn">Play Again</button>
+    </div>
+
+    <script src="questions.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
